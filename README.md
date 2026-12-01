@@ -1,4 +1,4 @@
-# # Hey, I'm Forest. Welcome to my GitHub.
+# Hey, I'm Forest. Welcome to my GitHub.
 
 I'm a Computer Science student at the University of British Columbia with experience in full-stack software development.
 
